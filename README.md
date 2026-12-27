@@ -31,11 +31,9 @@ O app lembra o último mapa, o lugar onde você parou em cada um e as opções l
 
 ## Como entra um mapa novo
 
-1. Desenhe o mapa em alguns tamanhos, um por zoom, e salve em PNG.
-2. Acrescente o mapa em `desenho/mapas.json`, com nome, cor de fundo, ponto inicial e opções.
-3. Rode `python3 desenho/cortar.py PASTA_DAS_IMAGENS`, os testes e o empacotamento.
+Os mapas ficam dentro do app, então um mapa novo pede uma versão nova: um `mapas-N.zip` e um QR code atualizado, instalados por cima do app que já está no relógio.
 
-A lista de mapas cabe dois na tela. Para o terceiro, ela precisa ganhar rolagem.
+O passo a passo completo, com o estilo do desenho, está em [CRIAR-MAPA.md](CRIAR-MAPA.md).
 
 ## O que é cada arquivo
 
@@ -45,6 +43,7 @@ A lista de mapas cabe dois na tela. Para o terceiro, ela precisa ganhar rolagem.
 | `qrcode-mapas.png` | QR code de instalação |
 | `mapas-telas.png` | Imagem das telas |
 | `mapas-codigo.zip` | Código-fonte e desenho dos mapas |
+| `CRIAR-MAPA.md` | Guia para criar um mapa e colocar no app |
 
 ## Versões
 
